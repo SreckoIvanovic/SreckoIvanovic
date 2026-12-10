@@ -17,11 +17,17 @@ TOKEN = os.environ["GITHUB_TOKEN"]
 OUT = sys.argv[1] if len(sys.argv) > 1 else "dist"
 FEATURED = [
     "NotchWin",
+    "stm32-computer-systems-design",
+    "computer-graphics-blender-unity-ar",
+    "parallel-distributed-computing-mpi",
     "rain-photo-app",
     "linux-systems-programming",
     "algorithms-and-data-compression-cpp",
-    "street-workout-locator",
-    "opencv-coursework",
+]
+# team projects hosted by a teammate: (owner, repo, description shown on the card)
+TEAM = [
+    ("TimotejZavski", "projektne_naloge",
+     "Team of 3: Blazor app, React + Node web app, Linux sysadmin & MQTT, YOLOv8 basketball detection"),
 ]
 IGNORED_LANGS = {"Makefile", "Batchfile", "Hack", "Dockerfile", "CMake", "Shell", "Handlebars"}
 
@@ -242,7 +248,22 @@ def wrap(text, width):
     return lines
 
 
-def repo_card(r):
+def rest(path):
+    req = urllib.request.Request("https://api.github.com/" + path,
+                                 headers={"Authorization": f"bearer {TOKEN}", "User-Agent": "profile-cards"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def team_card(owner, name, desc):
+    r = gql("""query($o:String!,$n:String!){ repository(owner:$o,name:$n){ name description stargazerCount url pushedAt
+              primaryLanguage{ name color } } }""", {"o": owner, "n": name})["repository"]
+    r["description"] = desc
+    mine = next((c["contributions"] for c in rest(f"repos/{owner}/{name}/contributors") if c["login"].lower() == LOGIN.lower()), 0)
+    return repo_card(r, badge=f"Team project · {mine} commits by me")
+
+
+def repo_card(r, badge=None):
     w, h = 480, 150
     lang = r["primaryLanguage"] or {"name": "", "color": DIM}
     updated = dt.datetime.fromisoformat(r["pushedAt"].replace("Z", "+00:00")).strftime("%b %Y")
@@ -253,6 +274,12 @@ def repo_card(r):
   <path d="M4 5a2 2 0 0 1 2-2h11v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 1 2-2h11" transform="translate(24,24) scale(0.9)" stroke="url(#accent)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="52" y="41" style="font-size:16.5px;font-weight:700;fill:#79c0ff">{esc(r["name"])}</text>
 </g>''']
+    if badge:
+        bw = 14 + 6.6 * len(badge)
+        body.append(f'''<g class="fade" style="animation-delay:.1s">
+  <rect x="{w-24-bw:.0f}" y="25" width="{bw:.0f}" height="22" rx="11" fill="url(#accent)" opacity="0.22" stroke="{ACCENT_C}" stroke-opacity="0.5"/>
+  <text x="{w-24-bw/2:.0f}" y="40" text-anchor="middle" style="font-size:11.5px;font-weight:700;fill:#e9d5ff">{esc(badge)}</text>
+</g>''')
     for i, line in enumerate(wrap(r["description"] or "No description.", 58)):
         body.append(f'<text class="label fade" style="animation-delay:.15s" x="24" y="{72 + i*19}">{esc(line)}</text>')
     body.append(f'''<g class="fade" style="animation-delay:.3s">
@@ -314,6 +341,11 @@ def main():
     for name in FEATURED:
         if name in by_name:
             files[f"repo-{name}.svg"] = repo_card(by_name[name])
+    for owner, name, desc in TEAM:
+        try:
+            files[f"repo-{name}.svg"] = team_card(owner, name, desc)
+        except Exception as e:  # a teammate's repo may move; don't break the whole run
+            print("team card failed:", name, e)
     for name, svg in files.items():
         if os.environ.get("STATIC"):  # local preview without animations
             import re

@@ -24,7 +24,8 @@
 - 🎓 Studying **Computer Science & Information Technologies** (professional bachelor's, VS) at **FERI, University of Maribor**
 - 🖥️ Latest build: **[NotchWin](https://github.com/SreckoIvanovic/NotchWin)** — a Dynamic Island–style notch for Windows with music, weather, system stats and notifications
 - 🧩 I like going deep *and* wide: kernel modules and x86 assembly, compression algorithms, OpenCV, full-stack web, Android
-- ⚡ This semester: **parallel & distributed computing**, **computer graphics & animation**, **computer systems design**
+- ⚡ This semester: **parallel & distributed computing (MPI)**, **computer graphics & AR**, **STM32 firmware**, **digital forensics**
+- 🤝 Built a 4-part team project with two classmates: Blazor, React + Node, Linux sysadmin and YOLOv8 computer vision
 - 🌱 Always learning by building something real
 
 <br clear="right"/>
@@ -42,7 +43,7 @@
   </tr>
   <tr>
     <td align="center"><b>Desktop & mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=dotnet,electron,androidstudio,godot,blender&perline=9" alt="Desktop and mobile"/></td>
+    <td><img src="https://skillicons.dev/icons?i=dotnet,electron,androidstudio,unity,blender,godot&perline=9" alt="Desktop and mobile"/></td>
   </tr>
   <tr>
     <td align="center"><b>Systems & tools</b></td>
@@ -89,13 +90,14 @@
       ⚙️ System administration & embedded software <a href="https://github.com/SreckoIvanovic/linux-systems-programming">📂</a><br/>
       👁️ Computer vision basics <a href="https://github.com/SreckoIvanovic/opencv-coursework">📂</a><br/>
       📊 Basics of statistics<br/>
+      🤝 Team project: Blazor · React + Node · sysadmin · YOLOv8 <a href="https://github.com/TimotejZavski/projektne_naloge">📂</a><br/>
       🔣 Programming languages · 🔢 discrete maths
     </td>
     <td>
-      ⚡ Parallel & distributed computing<br/>
-      ⚡ Computer graphics & animation<br/>
-      ⚡ Computer systems design<br/>
-      ⚡ Digital forensics<br/>
+      ⚡ Parallel & distributed computing <a href="https://github.com/SreckoIvanovic/parallel-distributed-computing-mpi">📂</a><br/>
+      ⚡ Computer graphics & animation <a href="https://github.com/SreckoIvanovic/computer-graphics-blender-unity-ar">📂</a><br/>
+      ⚡ Computer systems design <a href="https://github.com/SreckoIvanovic/stm32-computer-systems-design">📂</a><br/>
+      ⚡ Digital forensics <sub>(free elective)</sub><br/>
       🧠 Machine learning & knowledge discovery<br/>
       🧬 Evolutionary algorithms<br/>
       🔌 Embedded systems<br/>
@@ -110,11 +112,13 @@
 
 <p align="center">
   <a href="https://github.com/SreckoIvanovic/NotchWin"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-NotchWin.svg" width="49%" alt="NotchWin"/></a>
+  <a href="https://github.com/TimotejZavski/projektne_naloge"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-projektne_naloge.svg" width="49%" alt="projektne_naloge (team project)"/></a>
+  <a href="https://github.com/SreckoIvanovic/stm32-computer-systems-design"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-stm32-computer-systems-design.svg" width="49%" alt="stm32-computer-systems-design"/></a>
+  <a href="https://github.com/SreckoIvanovic/computer-graphics-blender-unity-ar"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-computer-graphics-blender-unity-ar.svg" width="49%" alt="computer-graphics-blender-unity-ar"/></a>
+  <a href="https://github.com/SreckoIvanovic/parallel-distributed-computing-mpi"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-parallel-distributed-computing-mpi.svg" width="49%" alt="parallel-distributed-computing-mpi"/></a>
   <a href="https://github.com/SreckoIvanovic/rain-photo-app"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-rain-photo-app.svg" width="49%" alt="rain-photo-app"/></a>
   <a href="https://github.com/SreckoIvanovic/linux-systems-programming"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-linux-systems-programming.svg" width="49%" alt="linux-systems-programming"/></a>
   <a href="https://github.com/SreckoIvanovic/algorithms-and-data-compression-cpp"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-algorithms-and-data-compression-cpp.svg" width="49%" alt="algorithms-and-data-compression-cpp"/></a>
-  <a href="https://github.com/SreckoIvanovic/street-workout-locator"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-street-workout-locator.svg" width="49%" alt="street-workout-locator"/></a>
-  <a href="https://github.com/SreckoIvanovic/opencv-coursework"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-opencv-coursework.svg" width="49%" alt="opencv-coursework"/></a>
 </p>
 
 ## 📊 GitHub at a glance
