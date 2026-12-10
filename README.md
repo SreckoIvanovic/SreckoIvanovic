@@ -15,6 +15,10 @@
   <img src="https://img.shields.io/badge/Year-3%20of%203-a855f7?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="Year 3"/>
 </p>
 
+<p align="center">
+  <a href="mailto:sreckoivanovic07@gmail.com"><img src="https://img.shields.io/badge/Gmail-sreckoivanovic07-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+</p>
+
 ---
 
 ## 👋 About me
@@ -88,12 +92,14 @@
       🌍 Web application development <a href="https://github.com/SreckoIvanovic/rain-photo-app">📂</a> <a href="https://github.com/SreckoIvanovic/php-news-mvc-coursework">📂</a><br/>
       ⚙️ System administration & embedded software <a href="https://github.com/SreckoIvanovic/linux-systems-programming">📂</a><br/>
       👁️ Computer vision basics <a href="https://github.com/SreckoIvanovic/opencv-coursework">📂</a><br/>
-      🔣 Programming languages · 🔢 discrete maths · 📊 statistics
+      📊 Basics of statistics<br/>
+      🔣 Programming languages · 🔢 discrete maths
     </td>
     <td>
       ⚡ Parallel & distributed computing<br/>
       ⚡ Computer graphics & animation<br/>
       ⚡ Computer systems design<br/>
+      ⚡ Digital forensics<br/>
       🧠 Machine learning & knowledge discovery<br/>
       🧬 Evolutionary algorithms<br/>
       🔌 Embedded systems<br/>
