@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/SreckoIvanovic">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=8B8CF8&center=true&vCenter=true&width=640&lines=Building+desktop+apps+that+feel+native+%F0%9F%96%A5%EF%B8%8F;From+x86+assembly+to+React+full-stack+%F0%9F%9A%80;Algorithms%2C+systems+%26+computer+vision+%F0%9F%A7%A0;Currently%3A+parallel+computing+%26+computer+graphics+%E2%9A%A1" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=8B8CF8&center=true&vCenter=true&width=760&lines=Building+desktop+apps+that+feel+native+%F0%9F%96%A5%EF%B8%8F;From+x86+assembly+to+React+full-stack+%F0%9F%9A%80;Algorithms%2C+systems+%26+computer+vision+%F0%9F%A7%A0;Now%3A+parallel+computing+%26+computer+graphics+%E2%9A%A1" alt="Typing intro"/>
   </a>
 </p>
 
@@ -13,10 +13,6 @@
   <img src="https://img.shields.io/badge/Maribor-Slovenia-6366f1?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Maribor, Slovenia"/>
   <img src="https://img.shields.io/badge/FERI-Computer%20Science%20%26%20IT%20(VS)-22d3ee?style=for-the-badge&logo=bookstack&logoColor=white" alt="FERI, Computer Science and IT (VS)"/>
   <img src="https://img.shields.io/badge/Year-3%20of%203-a855f7?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="Year 3"/>
-</p>
-
-<p align="center">
-  <a href="mailto:sreckoivanovic07@gmail.com"><img src="https://img.shields.io/badge/Gmail-sreckoivanovic07-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
 ---
