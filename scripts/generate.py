@@ -264,6 +264,40 @@ def repo_card(r):
     return frame(w, h, "\n".join(body))
 
 
+def wave_banner(w, h, title=None, subtitle=None, flip=False):
+    """Animated gradient banner with layered waves (header / footer)."""
+    def wave(y, amp, phase):
+        # filled from the top down to a wavy bottom edge (drawn 80px wider so it can sway)
+        xs = range(w + 80, -81, -20)
+        pts = " ".join(f"{x:.0f},{y + amp * math.sin((x / w) * 2 * math.pi * 1.4 + phase):.1f}" for x in xs)
+        return f"M-80,0 L{w+80},0 L{pts} Z"
+    t = "scale(1,-1) translate(0,-%d)" % h if flip else ""
+    texts = ""
+    if title:
+        texts = f'''<text x="{w/2}" y="{h*0.42:.0f}" text-anchor="middle" class="fade" style="font-size:56px;font-weight:800;fill:#ffffff;letter-spacing:1px">{esc(title)}</text>
+<text x="{w/2}" y="{h*0.42+40:.0f}" text-anchor="middle" class="fade" style="animation-delay:.25s;font-size:19px;font-weight:500;fill:#ffffffcc;letter-spacing:.5px">{esc(subtitle)}</text>'''
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{ACCENT_A}"/><stop offset="0.5" stop-color="{ACCENT_B}"/><stop offset="1" stop-color="{ACCENT_C}"/></linearGradient>
+</defs>
+<style>
+  text {{ font-family: {FONT}; }}
+  .fade {{ opacity: 0; animation: fade 1s ease-out forwards; }}
+  .w1 {{ animation: sway 9s ease-in-out infinite alternate; }}
+  .w2 {{ animation: sway 12s ease-in-out infinite alternate-reverse; }}
+  @keyframes fade {{ to {{ opacity: 1; }} }}
+  @keyframes sway {{ from {{ transform: translateX(-40px); }} to {{ transform: translateX(40px); }} }}
+</style>
+<g transform="{t}">
+  <path class="w2" d="{wave(h*0.86, 16, 2.2)}" fill="url(#g)" opacity="0.30"/>
+  <path class="w1" d="{wave(h*0.80, 14, 1.0)}" fill="url(#g)" opacity="0.50"/>
+  <path d="{wave(h*0.72, 12, 0)}" fill="url(#g)"/>
+</g>
+{texts}
+</svg>
+"""
+
+
 def main():
     user = gql(QUERY, {"login": LOGIN})["user"]
     days = [d for wk in user["contributionsCollection"]["contributionCalendar"]["weeks"] for d in wk["contributionDays"]]
@@ -273,6 +307,8 @@ def main():
         "stats.svg": stats_card(user, days),
         "languages.svg": languages_card(repos),
         "activity.svg": activity_card(days),
+        "header.svg": wave_banner(1000, 240, "Srećko Ivanović", "Computer Science & IT student  •  FERI Maribor"),
+        "footer.svg": wave_banner(1000, 110, flip=True),
     }
     by_name = {r["name"]: r for r in repos}
     for name in FEATURED:

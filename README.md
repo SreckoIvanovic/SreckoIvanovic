@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:22d3ee,50:6366f1,100:a855f7&text=Sre%C4%87ko%20Ivanovi%C4%87&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Computer%20Science%20%26%20IT%20student%20%E2%80%A2%20FERI%20Maribor&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Srećko Ivanović"/>
+  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/header.svg" width="100%" alt="Srećko Ivanović — Computer Science & IT student at FERI Maribor"/>
 </p>
 
 <p align="center">
@@ -130,5 +130,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:22d3ee,50:6366f1,100:a855f7" width="100%" alt=""/>
+  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/footer.svg" width="100%" alt=""/>
 </p>
