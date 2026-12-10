@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Maribor-Slovenia-6366f1?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Maribor, Slovenia"/>
-  <img src="https://img.shields.io/badge/FERI-Computer%20Science%20%26%20IT-22d3ee?style=for-the-badge&logo=bookstack&logoColor=white" alt="FERI"/>
+  <img src="https://img.shields.io/badge/FERI-Computer%20Science%20%26%20IT%20(VS)-22d3ee?style=for-the-badge&logo=bookstack&logoColor=white" alt="FERI, Computer Science and IT (VS)"/>
   <img src="https://img.shields.io/badge/Year-3%20of%203-a855f7?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="Year 3"/>
 </p>
 
@@ -21,10 +21,10 @@
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/SreckoIvanovic/NotchWin/main/docs/screenshots/music.png" alt="NotchWin"/>
 
-- 🎓 Studying **Computer Science & Information Technologies** at **FERI, University of Maribor**
+- 🎓 Studying **Computer Science & Information Technologies** (professional bachelor's, VS) at **FERI, University of Maribor**
 - 🖥️ Latest build: **[NotchWin](https://github.com/SreckoIvanovic/NotchWin)** — a Dynamic Island–style notch for Windows with music, weather, system stats and notifications
 - 🧩 I like going deep *and* wide: kernel modules and x86 assembly, compression algorithms, OpenCV, full-stack web, Android
-- ⚡ This semester: **parallel & distributed computing**, **computer graphics & animation**, **digital systems design**
+- ⚡ This semester: **parallel & distributed computing**, **computer graphics & animation**, **computer systems design**
 - 🌱 Always learning by building something real
 
 <br clear="right"/>
@@ -56,44 +56,50 @@
   </tr>
 </table>
 
-## 🎓 My path through FERI · Computer Science & IT
+## 🎓 My path through FERI · Computer Science & IT (VS)
+
+<sub>Professional bachelor's programme, 3 years · 180 ECTS · ✅ done · ⚡ now · 🔜 next · 📂 links lead to my coursework on GitHub</sub>
 
 <table>
   <tr>
     <th width="33%">✅ Year 1 — foundations</th>
-    <th width="33%">✅ Year 2 — systems & software</th>
+    <th width="33%">✅ Year 2 — building software</th>
     <th width="33%">⚡ Year 3 — specialisation</th>
   </tr>
   <tr valign="top">
     <td>
-      💻 Programming I & II<br/>
-      🧮 Algorithms & data structures<br/>
-      🔐 Applications of algorithms<br/>
-      🔢 Discrete structures<br/>
-      📈 Mathematical analysis<br/>
-      🖧 Computer systems basics<br/>
-      🌐 Web fundamentals<br/>
-      🗄️ Databases I
+      💻 Programming I & II <a href="https://github.com/SreckoIvanovic/first-year-c-cpp-coursework">📂</a> <a href="https://github.com/SreckoIvanovic/programming-ii-cpp-coursework">📂</a><br/>
+      🧮 Data structures<br/>
+      🔢 Algorithm basics<br/>
+      🌐 Introduction to the web <a href="https://github.com/SreckoIvanovic/first-year-web-coursework">📂</a><br/>
+      🛠️ Modern programming tools<br/>
+      🏗️ Computer organisation & architecture<br/>
+      🐧 Introduction to operating systems<br/>
+      🖥️ Introduction to computer science<br/>
+      📐 Mathematics I · 🗣️ technical English
     </td>
     <td>
-      🏗️ Computer architectures<br/>
-      🐧 Operating systems<br/>
-      📡 Network-oriented computing<br/>
-      🧰 Software development<br/>
-      📐 Linear algebra<br/>
-      🌍 Web programming<br/>
-      ⚙️ System software & administration<br/>
-      🤖 Artificial intelligence · 📷 signals & images
+      🔁 Algorithms in practice <a href="https://github.com/SreckoIvanovic/algorithms-and-data-compression-cpp">📂</a><br/>
+      🗄️ Databases I <a href="https://github.com/SreckoIvanovic/database-coursework-sql">📂</a><br/>
+      📡 Computer networks <a href="https://github.com/SreckoIvanovic/networking-coursework">📂</a><br/>
+      📱 Platform-specific app development <a href="https://github.com/SreckoIvanovic/street-workout-locator">📂</a><br/>
+      🎛️ User interfaces <a href="https://github.com/SreckoIvanovic/multimedijski-predvajalnik-wpf">📂</a> <a href="https://github.com/SreckoIvanovic/multimedijski-predvajalnik-electron">📂</a><br/>
+      🧰 Software systems development<br/>
+      🌍 Web application development <a href="https://github.com/SreckoIvanovic/rain-photo-app">📂</a> <a href="https://github.com/SreckoIvanovic/php-news-mvc-coursework">📂</a><br/>
+      ⚙️ System administration & embedded software <a href="https://github.com/SreckoIvanovic/linux-systems-programming">📂</a><br/>
+      👁️ Computer vision basics <a href="https://github.com/SreckoIvanovic/opencv-coursework">📂</a><br/>
+      🔣 Programming languages · 🔢 discrete maths · 📊 statistics
     </td>
     <td>
-      🧵 Parallel & distributed computing<br/>
-      🎨 Computer graphics & animation<br/>
-      🔌 Digital & embedded systems design<br/>
-      👁️ Computer vision & pattern recognition<br/>
-      📱 Platform-specific app development<br/>
-      🎮 Game development · 🎬 multimedia<br/>
-      🧑‍💻 Human–computer interaction<br/>
-      🎯 Final project
+      ⚡ Parallel & distributed computing<br/>
+      ⚡ Computer graphics & animation<br/>
+      ⚡ Computer systems design<br/>
+      🧠 Machine learning & knowledge discovery<br/>
+      🧬 Evolutionary algorithms<br/>
+      🔌 Embedded systems<br/>
+      🎬 Multimedia · 🎮 game development<br/>
+      🔜 Professional internship<br/>
+      🔜 Bachelor's thesis 🎓
     </td>
   </tr>
 </table>
