@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141b2d"/><stop offset="1" stop-color="#0b0f1a"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0" r="0.9"><stop offset="0" stop-color="#6366f1" stop-opacity="0.28"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+  
+</defs>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .title { font-size: 17px; font-weight: 700; fill: #e6edf3; }
+  .label { font-size: 12.5px; fill: #8b949e; }
+  .value { font-size: 22px; font-weight: 700; fill: #e6edf3; }
+  .small { font-size: 12px; fill: #8b949e; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+</style>
+<rect x="0.5" y="0.5" width="479" height="229" rx="16" fill="url(#bg)" stroke="#ffffff22"/>
+<rect x="0.5" y="0.5" width="479" height="229" rx="16" fill="url(#glow)"/>
+<rect x="24" y="0.5" width="432" height="2" rx="1" fill="url(#accent)" opacity="0.9"/>
+<text class="title fade" x="24" y="40">Srećko · GitHub stats</text>
+<g class="fade" style="animation-delay:0.10s">
+  <rect x="24" y="70" width="212" height="44" rx="12" fill="#ffffff0d" stroke="#ffffff14"/>
+  <g transform="translate(36,80) scale(1)"><rect width="24" height="24" rx="7" fill="url(#accent)" opacity="0.18"/>
+    <path d="M3 12h4l3-8 4 16 3-8h4" transform="translate(3,3) scale(0.75)" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <text class="label" x="70" y="89">Contributions (last year)</text>
+  <text x="70" y="106" style="font-size:16px;font-weight:700;fill:#e6edf3">521</text>
+</g>
+<g class="fade" style="animation-delay:0.18s">
+  <rect x="250" y="70" width="212" height="44" rx="12" fill="#ffffff0d" stroke="#ffffff14"/>
+  <g transform="translate(262,80) scale(1)"><rect width="24" height="24" rx="7" fill="url(#accent)" opacity="0.18"/>
+    <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM2 12h6M16 12h6" transform="translate(3,3) scale(0.75)" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <text class="label" x="296" y="89">Commits (last year)</text>
+  <text x="296" y="106" style="font-size:16px;font-weight:700;fill:#e6edf3">469</text>
+</g>
+<g class="fade" style="animation-delay:0.26s">
+  <rect x="24" y="122" width="212" height="44" rx="12" fill="#ffffff0d" stroke="#ffffff14"/>
+  <g transform="translate(36,132) scale(1)"><rect width="24" height="24" rx="7" fill="url(#accent)" opacity="0.18"/>
+    <path d="M4 5a2 2 0 0 1 2-2h11v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 1 2-2h11" transform="translate(3,3) scale(0.75)" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <text class="label" x="70" y="141">Public repositories</text>
+  <text x="70" y="158" style="font-size:16px;font-weight:700;fill:#e6edf3">21</text>
+</g>
+<g class="fade" style="animation-delay:0.34s">
+  <rect x="250" y="122" width="212" height="44" rx="12" fill="#ffffff0d" stroke="#ffffff14"/>
+  <g transform="translate(262,132) scale(1)"><rect width="24" height="24" rx="7" fill="url(#accent)" opacity="0.18"/>
+    <path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" transform="translate(3,3) scale(0.75)" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <text class="label" x="296" y="141">Languages used</text>
+  <text x="296" y="158" style="font-size:16px;font-weight:700;fill:#e6edf3">14</text>
+</g>
+<g class="fade" style="animation-delay:0.42s">
+  <rect x="24" y="174" width="212" height="44" rx="12" fill="#ffffff0d" stroke="#ffffff14"/>
+  <g transform="translate(36,184) scale(1)"><rect width="24" height="24" rx="7" fill="url(#accent)" opacity="0.18"/>
+    <path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 1 1 2 2 3-3z" transform="translate(3,3) scale(0.75)" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <text class="label" x="70" y="193">Current streak</text>
+  <text x="70" y="210" style="font-size:16px;font-weight:700;fill:#e6edf3">0 d</text>
+</g>
+<g class="fade" style="animation-delay:0.50s">
+  <rect x="250" y="174" width="212" height="44" rx="12" fill="#ffffff0d" stroke="#ffffff14"/>
+  <g transform="translate(262,184) scale(1)"><rect width="24" height="24" rx="7" fill="url(#accent)" opacity="0.18"/>
+    <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4" transform="translate(3,3) scale(0.75)" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <text class="label" x="296" y="193">Longest streak</text>
+  <text x="296" y="210" style="font-size:16px;font-weight:700;fill:#e6edf3">10 d</text>
+</g>
+</svg>
