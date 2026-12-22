@@ -3,34 +3,37 @@
   <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/header.svg" width="100%" alt="Srećko Ivanović — Computer Science & IT student at FERI Maribor"/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/SreckoIvanovic">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=8B8CF8&center=true&vCenter=true&width=760&lines=Building+desktop+apps+that+feel+native+%F0%9F%96%A5%EF%B8%8F;From+x86+assembly+to+React+full-stack+%F0%9F%9A%80;Algorithms%2C+systems+%26+computer+vision+%F0%9F%A7%A0;Now%3A+parallel+computing+%26+computer+graphics+%E2%9A%A1" alt="Typing intro"/>
-  </a>
-</p>
+Third-year Computer Science & IT student (professional bachelor's) at **FERI, University of Maribor**, Slovenia.
+I build Windows desktop apps in C#/.NET and work close to the system in C: Linux, STM32 and MPI.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Maribor-Slovenia-6366f1?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Maribor, Slovenia"/>
-  <img src="https://img.shields.io/badge/FERI-Computer%20Science%20%26%20IT%20(VS)-22d3ee?style=for-the-badge&logo=bookstack&logoColor=white" alt="FERI, Computer Science and IT (VS)"/>
-  <img src="https://img.shields.io/badge/Year-3%20of%203-a855f7?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="Year 3"/>
-</p>
+## NotchWin
 
----
+<a href="https://github.com/SreckoIvanovic/NotchWin"><img align="right" width="320" src="https://raw.githubusercontent.com/SreckoIvanovic/NotchWin/main/docs/screenshots/music.png" alt="NotchWin's music panel at the top of a Windows screen"/></a>
 
-## 👋 About me
+A Dynamic Island–style notch for Windows with music, a file shelf, system stats, weather and notifications.
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/SreckoIvanovic/NotchWin/main/docs/screenshots/music.png" alt="NotchWin"/>
+- Published in the **[Microsoft Store](https://apps.microsoft.com/detail/9P9Q5R62G2FV)** and on [GitHub](https://github.com/SreckoIvanovic/NotchWin/releases/latest)
+- C#, WPF, .NET 10, WinRT and Win32
+- Unit tests, and CI that builds the Store package on every pull request
 
-- 🎓 Studying **Computer Science & Information Technologies** (professional bachelor's, VS) at **FERI, University of Maribor**
-- 🖥️ Latest build: **[NotchWin](https://github.com/SreckoIvanovic/NotchWin)** — a Dynamic Island–style notch for Windows with music, weather, system stats and notifications
-- 🧩 I like going deep *and* wide: kernel modules and x86 assembly, compression algorithms, OpenCV, full-stack web, Android
-- ⚡ This semester: **parallel & distributed computing (MPI)**, **computer graphics & AR**, **STM32 firmware**, **digital forensics**
-- 🤝 Built a 4-part team project with two classmates: Blazor, React + Node, Linux sysadmin and YOLOv8 computer vision
-- 🌱 Always learning by building something real
+**[Code and screenshots →](https://github.com/SreckoIvanovic/NotchWin)**
 
 <br clear="right"/>
 
-## 🛠️ Tech stack
+## More projects
+
+<p align="center">
+  <a href="https://github.com/SreckoIvanovic/linux-systems-programming"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-linux-systems-programming.svg" width="49%" alt="linux-systems-programming"/></a>
+  <a href="https://github.com/SreckoIvanovic/stm32-computer-systems-design"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-stm32-computer-systems-design.svg" width="49%" alt="stm32-computer-systems-design"/></a>
+  <a href="https://github.com/SreckoIvanovic/parallel-distributed-computing-mpi"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-parallel-distributed-computing-mpi.svg" width="49%" alt="parallel-distributed-computing-mpi"/></a>
+  <a href="https://github.com/TimotejZavski/projektne_naloge"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-projektne_naloge.svg" width="49%" alt="projektne_naloge"/></a>
+  <a href="https://github.com/SreckoIvanovic/rain-photo-app"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-rain-photo-app.svg" width="49%" alt="rain-photo-app"/></a>
+  <a href="https://github.com/SreckoIvanovic/computer-graphics-blender-unity-ar"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-computer-graphics-blender-unity-ar.svg" width="49%" alt="computer-graphics-blender-unity-ar"/></a>
+</p>
+
+<sub>In the team project I worked on the CI pipeline, MQTT, Docker and API tests, among other things.</sub>
+
+## Tech stack
 
 <table align="center">
   <tr>
@@ -57,7 +60,19 @@
   </tr>
 </table>
 
-## 🎓 My path through FERI · Computer Science & IT (VS)
+## GitHub at a glance
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/stats.svg" width="49%" alt="GitHub stats"/>
+  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/languages.svg" width="49%" alt="Most used languages"/>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/activity.svg" width="99%" alt="Contribution activity"/>
+</p>
+
+<details>
+<summary><b>My courses at FERI, with links to the coursework</b></summary>
+<br/>
 
 <sub>Professional bachelor's programme, 3 years · 180 ECTS · ✅ done · ⚡ now · 🔜 next · 📂 links lead to my coursework on GitHub</sub>
 
@@ -108,38 +123,7 @@
   </tr>
 </table>
 
-## 🚀 Featured projects
-
-<p align="center">
-  <a href="https://github.com/SreckoIvanovic/NotchWin"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-NotchWin.svg" width="49%" alt="NotchWin"/></a>
-  <a href="https://github.com/TimotejZavski/projektne_naloge"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-projektne_naloge.svg" width="49%" alt="projektne_naloge (team project)"/></a>
-  <a href="https://github.com/SreckoIvanovic/stm32-computer-systems-design"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-stm32-computer-systems-design.svg" width="49%" alt="stm32-computer-systems-design"/></a>
-  <a href="https://github.com/SreckoIvanovic/computer-graphics-blender-unity-ar"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-computer-graphics-blender-unity-ar.svg" width="49%" alt="computer-graphics-blender-unity-ar"/></a>
-  <a href="https://github.com/SreckoIvanovic/parallel-distributed-computing-mpi"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-parallel-distributed-computing-mpi.svg" width="49%" alt="parallel-distributed-computing-mpi"/></a>
-  <a href="https://github.com/SreckoIvanovic/rain-photo-app"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-rain-photo-app.svg" width="49%" alt="rain-photo-app"/></a>
-  <a href="https://github.com/SreckoIvanovic/linux-systems-programming"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-linux-systems-programming.svg" width="49%" alt="linux-systems-programming"/></a>
-  <a href="https://github.com/SreckoIvanovic/algorithms-and-data-compression-cpp"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-algorithms-and-data-compression-cpp.svg" width="49%" alt="algorithms-and-data-compression-cpp"/></a>
-</p>
-
-## 📊 GitHub at a glance
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/stats.svg" width="49%" alt="GitHub stats"/>
-  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/languages.svg" width="49%" alt="Most used languages"/>
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/activity.svg" width="99%" alt="Contribution activity"/>
-</p>
-
-## 🐍 Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/snake-dark.svg" width="100%" alt="Snake eating my contribution graph"/>
-  </picture>
-</p>
+</details>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/footer.svg" width="100%" alt=""/>
