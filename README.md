@@ -50,7 +50,7 @@ STM32_USB_Device_Library  2.5.3    confirmed-by-hash
   <a href="https://github.com/SreckoIvanovic/computer-graphics-blender-unity-ar"><img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/repo-computer-graphics-blender-unity-ar.svg" width="49%" alt="computer-graphics-blender-unity-ar"/></a>
 </p>
 
-<sub>In the team project I worked on the CI pipeline, MQTT, Docker and API tests, among other things.</sub>
+<sub>In the team project I wrote a large part of the .NET MAUI Blazor mobile app (GPS, MQTT messages, sync with the REST API), API tests, the CI pipeline and the Docker setup for the vision service.</sub>
 
 ## Tech stack
 
