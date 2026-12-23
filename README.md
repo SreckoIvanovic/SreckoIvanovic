@@ -4,7 +4,8 @@
 </p>
 
 Third-year Computer Science & IT student (professional bachelor's) at **FERI, University of Maribor**, Slovenia.
-I build Windows desktop apps in C#/.NET and work close to the system in C: Linux, STM32 and MPI.
+I build Windows desktop apps in C#/.NET and tools for embedded firmware and its security.
+I also like working close to the system in C: Linux, STM32 and MPI.
 
 ## NotchWin
 
@@ -19,6 +20,24 @@ A Dynamic Island–style notch for Windows with music, a file shelf, system stat
 **[Code and screenshots →](https://github.com/SreckoIvanovic/NotchWin)**
 
 <br clear="right"/>
+
+## FirmBOM
+
+A command line tool that reads an STM32CubeMX project and writes its software bill of materials (SBOM, CycloneDX 1.6).
+
+```text
+COMPONENT                 VERSION  STATUS
+STM32F3xx_HAL_Driver      1.5.8    confirmed-by-hash
+cmsis-device-f3           2.3.8    confirmed-by-hash
+CMSIS-Core                5.1      confirmed-by-hash
+STM32_USB_Device_Library  2.5.3    confirmed-by-hash
+```
+
+- Covers 25 STM32 families and confirms versions by comparing file hashes with ST's releases
+- 98 of 98 versions correct on a new sample of 31 public projects
+- Python without runtime dependencies, with unit tests and CI
+
+**[Code and measurements →](https://github.com/SreckoIvanovic/firmbom)**
 
 ## More projects
 
