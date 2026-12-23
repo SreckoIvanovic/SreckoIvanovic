@@ -23,7 +23,6 @@ FEATURED = [
     "parallel-distributed-computing-mpi",
     "rain-photo-app",
     "linux-systems-programming",
-    "algorithms-and-data-compression-cpp",
 ]
 # team projects hosted by a teammate: (owner, repo, description shown on the card)
 TEAM = [

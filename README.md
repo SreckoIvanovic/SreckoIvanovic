@@ -103,10 +103,10 @@ STM32_USB_Device_Library  2.5.3    confirmed-by-hash
   </tr>
   <tr valign="top">
     <td>
-      💻 Programming I & II <a href="https://github.com/SreckoIvanovic/first-year-c-cpp-coursework">📂</a> <a href="https://github.com/SreckoIvanovic/programming-ii-cpp-coursework">📂</a><br/>
+      💻 Programming I & II <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-1/c-cpp">📂</a> <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-1/programming-ii-cpp">📂</a><br/>
       🧮 Data structures<br/>
       🔢 Algorithm basics<br/>
-      🌐 Introduction to the web <a href="https://github.com/SreckoIvanovic/first-year-web-coursework">📂</a><br/>
+      🌐 Introduction to the web <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-1/web">📂</a><br/>
       🛠️ Modern programming tools<br/>
       🏗️ Computer organisation & architecture<br/>
       🐧 Introduction to operating systems<br/>
@@ -114,15 +114,15 @@ STM32_USB_Device_Library  2.5.3    confirmed-by-hash
       📐 Mathematics I · 🗣️ technical English
     </td>
     <td>
-      🔁 Algorithms in practice <a href="https://github.com/SreckoIvanovic/algorithms-and-data-compression-cpp">📂</a><br/>
-      🗄️ Databases I <a href="https://github.com/SreckoIvanovic/database-coursework-sql">📂</a><br/>
-      📡 Computer networks <a href="https://github.com/SreckoIvanovic/networking-coursework">📂</a><br/>
+      🔁 Algorithms in practice <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-2/algorithms-cpp">📂</a><br/>
+      🗄️ Databases I <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-2/databases-mysql">📂</a><br/>
+      📡 Computer networks <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-2/networking">📂</a><br/>
       📱 Platform-specific app development <a href="https://github.com/SreckoIvanovic/street-workout-locator">📂</a><br/>
-      🎛️ User interfaces <a href="https://github.com/SreckoIvanovic/multimedijski-predvajalnik-wpf">📂</a> <a href="https://github.com/SreckoIvanovic/multimedijski-predvajalnik-electron">📂</a><br/>
+      🎛️ User interfaces <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-2/media-player-wpf">📂</a> <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-2/media-player-electron">📂</a><br/>
       🧰 Software systems development<br/>
-      🌍 Web application development <a href="https://github.com/SreckoIvanovic/rain-photo-app">📂</a> <a href="https://github.com/SreckoIvanovic/php-news-mvc-coursework">📂</a><br/>
+      🌍 Web application development <a href="https://github.com/SreckoIvanovic/rain-photo-app">📂</a> <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-2/php-news-mvc">📂</a><br/>
       ⚙️ System administration & embedded software <a href="https://github.com/SreckoIvanovic/linux-systems-programming">📂</a><br/>
-      👁️ Computer vision basics <a href="https://github.com/SreckoIvanovic/opencv-coursework">📂</a><br/>
+      👁️ Computer vision basics <a href="https://github.com/SreckoIvanovic/feri-coursework/tree/main/year-2/computer-vision-opencv">📂</a><br/>
       📊 Basics of statistics<br/>
       🤝 Team project: Blazor · React + Node · sysadmin · YOLOv8 <a href="https://github.com/TimotejZavski/projektne_naloge">📂</a><br/>
       🔣 Programming languages · 🔢 discrete maths
