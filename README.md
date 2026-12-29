@@ -21,6 +21,21 @@ A Dynamic Island–style notch for Windows with music, a file shelf, system stat
 
 <br clear="right"/>
 
+## Gimme Ten
+
+<a href="https://github.com/SreckoIvanovic/gimme-ten"><img align="right" width="320" src="https://raw.githubusercontent.com/SreckoIvanovic/gimme-ten/main/docs/screenshots/break.webp" alt="A blind comes down over the desktop, somebody does three squats, and the blind goes up again"/></a>
+
+A Windows app that covers your screen every 45 minutes and only lets go after ten squats.
+
+- Version 1.0.0 is on [GitHub](https://github.com/SreckoIvanovic/gimme-ten/releases/latest) and in my [Scoop bucket](https://github.com/SreckoIvanovic/scoop-bucket)
+- The camera counts the squats on your computer: pictures are never saved and never sent
+- C#, WPF, .NET 10, WinRT and Win32
+- More than 600 tests, and CI that runs the finished app on two versions of Windows
+
+**[Code and screenshots →](https://github.com/SreckoIvanovic/gimme-ten)**
+
+<br clear="right"/>
+
 ## FirmBOM
 
 A command line tool that reads an STM32CubeMX project and writes its software bill of materials (SBOM, CycloneDX 1.6).
