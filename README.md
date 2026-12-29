@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/header.svg" width="100%" alt="Srećko Ivanović — Computer Science & IT student at FERI Maribor"/>
+  <img src="https://raw.githubusercontent.com/SreckoIvanovic/SreckoIvanovic/output/header.svg" width="100%" alt="Srećko Ivanović - Computer Science & IT student at FERI Maribor"/>
 </p>
 
 Third-year Computer Science & IT student (professional bachelor's) at **FERI, University of Maribor**, Slovenia.
@@ -11,7 +11,7 @@ I also like working close to the system in C: Linux, STM32 and MPI.
 
 <a href="https://github.com/SreckoIvanovic/NotchWin"><img align="right" width="320" src="https://raw.githubusercontent.com/SreckoIvanovic/NotchWin/main/docs/screenshots/music.png" alt="NotchWin's music panel at the top of a Windows screen"/></a>
 
-A Dynamic Island–style notch for Windows with music, a file shelf, system stats, weather and notifications.
+A Dynamic Island-style notch for Windows with music, a file shelf, system stats, weather and notifications.
 
 - Published in the **[Microsoft Store](https://apps.microsoft.com/detail/9P9Q5R62G2FV)** and on [GitHub](https://github.com/SreckoIvanovic/NotchWin/releases/latest)
 - C#, WPF, .NET 10, WinRT and Win32
@@ -112,9 +112,9 @@ STM32_USB_Device_Library  2.5.3    confirmed-by-hash
 
 <table>
   <tr>
-    <th width="33%">✅ Year 1 — foundations</th>
-    <th width="33%">✅ Year 2 — building software</th>
-    <th width="33%">⚡ Year 3 — specialisation</th>
+    <th width="33%">✅ Year 1 - foundations</th>
+    <th width="33%">✅ Year 2 - building software</th>
+    <th width="33%">⚡ Year 3 - specialisation</th>
   </tr>
   <tr valign="top">
     <td>
