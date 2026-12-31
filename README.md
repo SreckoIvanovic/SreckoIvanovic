@@ -28,7 +28,7 @@ A Dynamic Island-style notch for Windows with music, quick controls, a file shel
 
 A Windows app that covers your screen every 45 minutes and only lets go after ten squats.
 
-- Published in the **[Microsoft Store](https://apps.microsoft.com/detail/9MWLZSPQSG1D)**, on [GitHub](https://github.com/SreckoIvanovic/gimme-ten/releases/latest) and in my [Scoop bucket](https://github.com/SreckoIvanovic/scoop-bucket)
+- Published in the **[Microsoft Store](https://apps.microsoft.com/detail/9MWLZSPQSG1D)**, on [GitHub](https://github.com/SreckoIvanovic/gimme-ten/releases/latest), on [winget](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SreckoIvanovic/GimmeTen) and in my [Scoop bucket](https://github.com/SreckoIvanovic/scoop-bucket)
 - The camera counts the squats on your computer: pictures are never saved and never sent
 - C#, WPF, .NET 10, WinRT and Win32
 - More than 600 tests, and CI that runs the finished app on two versions of Windows
@@ -43,7 +43,7 @@ A Windows app that covers your screen every 45 minutes and only lets go after te
 
 Ctrl+Shift+T for all of Windows: it reopens the last closed program, document or folder with all its tabs.
 
-- On [GitHub](https://github.com/SreckoIvanovic/unclose/releases/latest) and in my [Scoop bucket](https://github.com/SreckoIvanovic/scoop-bucket)
+- On [GitHub](https://github.com/SreckoIvanovic/unclose/releases/latest), on [winget](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SreckoIvanovic/Unclose) and in my [Scoop bucket](https://github.com/SreckoIvanovic/scoop-bucket)
 - Word, Excel and PowerPoint come back with the exact document, in the same place on the screen
 - C#, WPF, .NET 10 and Win32, without any network code
 - More than 180 unit tests, and CI that presses the real shortcut on two versions of Windows
