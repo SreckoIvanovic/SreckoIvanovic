@@ -9,13 +9,14 @@ I also like working close to the system in C: Linux, STM32 and MPI.
 
 ## NotchWin
 
-<a href="https://github.com/SreckoIvanovic/NotchWin"><img align="right" width="320" src="https://raw.githubusercontent.com/SreckoIvanovic/NotchWin/main/docs/screenshots/music.png" alt="NotchWin's music panel at the top of a Windows screen"/></a>
+<a href="https://github.com/SreckoIvanovic/NotchWin"><img align="right" width="320" src="https://raw.githubusercontent.com/SreckoIvanovic/NotchWin/main/docs/notchwin-wide.webp" alt="The notch opens under the mouse, skips a song, shows the networks, the system, the weather and the calendar, changes its color, and closes again"/></a>
 
-A Dynamic Island-style notch for Windows with music, a file shelf, system stats, weather and notifications.
+A Dynamic Island-style notch for Windows with music, quick controls, a file shelf, system stats, a timer, weather and notifications.
 
-- Published in the **[Microsoft Store](https://apps.microsoft.com/detail/9P9Q5R62G2FV)** and on [GitHub](https://github.com/SreckoIvanovic/NotchWin/releases/latest)
+- Published in the **[Microsoft Store](https://apps.microsoft.com/detail/9P9Q5R62G2FV)**, on [GitHub](https://github.com/SreckoIvanovic/NotchWin/releases/latest) and in my [Scoop bucket](https://github.com/SreckoIvanovic/scoop-bucket)
 - C#, WPF, .NET 10, WinRT and Win32
-- Unit tests, and CI that builds the Store package on every pull request
+- More than 400 unit tests, and CI that builds the Store package on every pull request
+- [Trailer with sound](https://github.com/SreckoIvanovic/NotchWin/raw/main/docs/trailer.mp4) (one minute, 8.1 MB)
 
 **[Code and screenshots →](https://github.com/SreckoIvanovic/NotchWin)**
 
