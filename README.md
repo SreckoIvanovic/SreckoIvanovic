@@ -13,7 +13,7 @@ I also like working close to the system in C: Linux, STM32 and MPI.
 
 A Dynamic Island-style notch for Windows with music, quick controls, a file shelf, system stats, a timer, weather and notifications.
 
-- Published in the **[Microsoft Store](https://apps.microsoft.com/detail/9P9Q5R62G2FV)**, on [GitHub](https://github.com/SreckoIvanovic/NotchWin/releases/latest) and in my [Scoop bucket](https://github.com/SreckoIvanovic/scoop-bucket)
+- Published in the **[Microsoft Store](https://apps.microsoft.com/detail/9P9Q5R62G2FV)**, on [GitHub](https://github.com/SreckoIvanovic/NotchWin/releases/latest), on [winget](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SreckoIvanovic/NotchWin) and in my [Scoop bucket](https://github.com/SreckoIvanovic/scoop-bucket)
 - C#, WPF, .NET 10, WinRT and Win32
 - More than 400 unit tests, and CI that builds the Store package on every pull request
 - [Trailer with sound](https://github.com/SreckoIvanovic/NotchWin/raw/main/docs/trailer.mp4) (one minute, 8.1 MB)
